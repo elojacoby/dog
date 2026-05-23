@@ -1,0 +1,17 @@
+name: dog_life_backend
+description: An empty conduit application.
+version: 0.0.1
+publish_to: none
+
+environment:
+  sdk: ">=3.0.0 <4.0.0" # Ajuste leve se necessário para compatibilidade do Conduit
+
+dependencies:
+  conduit: ^6.0.0
+  conduit_core: ^6.0.0
+  firedart: 0.9.8 # Este é o único pacote do Firebase para o backend!
+  http_server: ^1.2.0
+
+dev_dependencies:
+  test: ^1.25.2
+  conduit_test: ^6.0.0

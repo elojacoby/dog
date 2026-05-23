@@ -1,0 +1,1 @@
+ C:\\1FACULDADE\\dog-pronto\\dog_life_app\\build\\742e9398090a0607162a2a8e5ed2e790\\dart_build_result.json: 

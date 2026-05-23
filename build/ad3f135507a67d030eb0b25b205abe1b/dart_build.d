@@ -1,0 +1,1 @@
+ C:\\1FACULDADE\\dog\\dog_life_app\\build\\ad3f135507a67d030eb0b25b205abe1b\\dart_build_result.json: 
